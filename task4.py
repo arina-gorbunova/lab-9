@@ -11,7 +11,7 @@ while True:
     try: 
         start_range = int(input("Введите начало диапазона:"))
         end_range = int(input("Введите конец диапазона:"))
-        if start_range < end_range:
+        if start_range <= end_range:
             break
         else:
             print("Ошибка! Начало должно быть меньше, чем конец")
